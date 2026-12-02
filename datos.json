@@ -519,12 +519,12 @@
               "dano": 40
             },
             {
-              "hasta": 55,
+              "hasta": 60,
               "dano": 34
             },
             {
               "hasta": 9999,
-              "dano": 30
+              "dano": 32
             }
           ],
           "zonas": {
@@ -695,12 +695,12 @@
           "notas": "",
           "tramos": [
             {
-              "hasta": 14,
-              "dano": 34
+              "hasta": 13,
+              "dano": 32
             },
             {
-              "hasta": 24,
-              "dano": 30
+              "hasta": 21,
+              "dano": 29
             },
             {
               "hasta": 9999,
@@ -708,14 +708,14 @@
             }
           ],
           "zonas": {
-            "Cabeza": 38,
-            "Cuello": 32,
-            "Torso superior": 32,
-            "Brazos": 32,
-            "Abdomen": 29,
-            "Manos": 32,
-            "Piernas": 29,
-            "Pies": 29
+            "Cabeza": 36,
+            "Cuello": 30,
+            "Torso superior": 30,
+            "Brazos": 30,
+            "Abdomen": 28,
+            "Manos": 30,
+            "Piernas": 28,
+            "Pies": 28
           }
         }
       }
@@ -801,8 +801,8 @@
           ],
           "zonas": {
             "Cabeza": 38,
-            "Cuello": 32,
-            "Torso superior": 32,
+            "Cuello": 30,
+            "Torso superior": 30,
             "Brazos": 27,
             "Abdomen": 25,
             "Manos": 27,
@@ -880,11 +880,11 @@
           "tramos": [
             {
               "hasta": 13,
-              "dano": 45
+              "dano": 44
             },
             {
-              "hasta": 23,
-              "dano": 41
+              "hasta": 22,
+              "dano": 39
             },
             {
               "hasta": 9999,
@@ -892,14 +892,14 @@
             }
           ],
           "zonas": {
-            "Cabeza": 51,
-            "Cuello": 45,
-            "Torso superior": 45,
-            "Brazos": 45,
-            "Abdomen": 40,
-            "Manos": 45,
-            "Piernas": 40,
-            "Pies": 40
+            "Cabeza": 50,
+            "Cuello": 44,
+            "Torso superior": 44,
+            "Brazos": 44,
+            "Abdomen": 39,
+            "Manos": 44,
+            "Piernas": 39,
+            "Pies": 39
           }
         }
       }
@@ -971,11 +971,11 @@
           "notas": "",
           "tramos": [
             {
-              "hasta": 10,
+              "hasta": 11,
               "dano": 28
             },
             {
-              "hasta": 20,
+              "hasta": 21,
               "dano": 25
             },
             {
@@ -1588,24 +1588,24 @@
           "tramos": [
             {
               "hasta": 35,
-              "dano": 31
+              "dano": 30
             },
             {
               "hasta": 52,
-              "dano": 28
+              "dano": 26
             },
             {
               "hasta": 9999,
-              "dano": 26
+              "dano": 24
             }
           ],
           "zonas": {
-            "Cabeza": 38,
-            "Cuello": 31,
-            "Torso superior": 31,
-            "Brazos": 31,
+            "Cabeza": 34,
+            "Cuello": 30,
+            "Torso superior": 30,
+            "Brazos": 30,
             "Abdomen": 27,
-            "Manos": 31,
+            "Manos": 30,
             "Piernas": 27,
             "Pies": 27
           }
@@ -1756,7 +1756,7 @@
           "tramos": [
             {
               "hasta": 11,
-              "dano": 26
+              "dano": 27
             },
             {
               "hasta": 20,
@@ -1768,14 +1768,14 @@
             }
           ],
           "zonas": {
-            "Cabeza": 29,
-            "Cuello": 26,
-            "Torso superior": 26,
-            "Brazos": 26,
-            "Abdomen": 20,
-            "Manos": 26,
-            "Piernas": 20,
-            "Pies": 20
+            "Cabeza": 31,
+            "Cuello": 27,
+            "Torso superior": 27,
+            "Brazos": 27,
+            "Abdomen": 21,
+            "Manos": 27,
+            "Piernas": 21,
+            "Pies": 21
           }
         }
       }
